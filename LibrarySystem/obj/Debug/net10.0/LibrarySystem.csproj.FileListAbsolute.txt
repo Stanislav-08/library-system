@@ -1,0 +1,15 @@
+/workspaces/library-system/LibrarySystem/bin/Debug/net10.0/LibrarySystem
+/workspaces/library-system/LibrarySystem/bin/Debug/net10.0/LibrarySystem.deps.json
+/workspaces/library-system/LibrarySystem/bin/Debug/net10.0/LibrarySystem.runtimeconfig.json
+/workspaces/library-system/LibrarySystem/bin/Debug/net10.0/LibrarySystem.dll
+/workspaces/library-system/LibrarySystem/bin/Debug/net10.0/LibrarySystem.pdb
+/workspaces/library-system/LibrarySystem/obj/Debug/net10.0/LibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/library-system/LibrarySystem/obj/Debug/net10.0/LibrarySystem.AssemblyInfoInputs.cache
+/workspaces/library-system/LibrarySystem/obj/Debug/net10.0/LibrarySystem.AssemblyInfo.cs
+/workspaces/library-system/LibrarySystem/obj/Debug/net10.0/LibrarySystem.csproj.CoreCompileInputs.cache
+/workspaces/library-system/LibrarySystem/obj/Debug/net10.0/LibrarySystem.sourcelink.json
+/workspaces/library-system/LibrarySystem/obj/Debug/net10.0/LibrarySystem.dll
+/workspaces/library-system/LibrarySystem/obj/Debug/net10.0/refint/LibrarySystem.dll
+/workspaces/library-system/LibrarySystem/obj/Debug/net10.0/LibrarySystem.pdb
+/workspaces/library-system/LibrarySystem/obj/Debug/net10.0/LibrarySystem.genruntimeconfig.cache
+/workspaces/library-system/LibrarySystem/obj/Debug/net10.0/ref/LibrarySystem.dll
