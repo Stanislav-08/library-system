@@ -1,7 +1,7 @@
 namespace LibrarySystem;
 public class Book
 {
-public string Title { get; set; } = &quot;&quot;;
-public string Author { get; set; } = &quot;&quot;;
+public string Title { get; set; } = "";
+public string Author { get; set; } = "";
 public int Year { get; set; }
 }
